@@ -45,7 +45,7 @@ class Dog extends Animal {
 public class ObjectClassDemo {
 
     public static void main(String[] args) {
-
+        Dog d0 = new Dog();
         Dog d1 = new Dog("Tommy");
         Dog d2 = new Dog("Tommy");
         Dog d3 = d1;
